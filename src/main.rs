@@ -1,4 +1,4 @@
-use std::time::Duration;
+use std::time::{Duration};
 
 use reqwest::{Error, header::{HeaderMap, USER_AGENT}};
 use scraper::{Html, Selector};
@@ -110,7 +110,6 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
     for (i, book) in all_books.iter().take(5).enumerate() {
         println!("{}. Title: {}, Rating: {} Stars, Cost: {}", i+1, book.title, book.rating, book.cost);
     }
-
 
     Ok(())
 }
